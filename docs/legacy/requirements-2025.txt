@@ -3,7 +3,7 @@ tensorflow-macos==2.15.0
 tensorflow-metal==1.1.0  # GPU acceleration on M3
 torch==2.1.0
 torchvision==0.16.0
-transformers==4.36.0
+transformers==5.25.0
 
 # Data processing
 numpy==1.24.3
