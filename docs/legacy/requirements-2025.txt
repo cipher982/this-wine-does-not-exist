@@ -19,7 +19,7 @@ pydantic==2.5.3
 Pillow==10.1.0
 matplotlib==3.8.2
 tqdm==4.66.1
-python-dotenv==1.0.0
+python-dotenv==1.2.2
 
 # Jupyter for testing
 jupyter==1.0.0
