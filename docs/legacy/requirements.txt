@@ -1,4 +1,4 @@
-﻿astroid==2.2.5
+astroid==2.2.5
 attrs==19.3.0
 backcall==0.2.0
 beautifulsoup4==4.9.1
@@ -19,7 +19,7 @@ gitdb==4.0.5
 GitPython==3.1.7
 gql==0.2.0
 graphql-core==1.1
-idna==2.10
+idna==3.15
 importlib-metadata @ file:///C:/ci/importlib-metadata_1593431910144/work
 ipykernel @ file:///C:/ci/ipykernel_1596206775157/work/dist/ipykernel-5.3.4-py3-none-any.whl
 ipython @ file:///C:/ci/ipython_1593446240034/work
